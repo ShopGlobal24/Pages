@@ -2993,14 +2993,14 @@
       }
     }
     async function saveDB() {
-      try {
-        await window.storage.set(STORAGE_KEY, JSON.stringify(DB), true);
-      } catch (e) {
-        toast(
-          "Couldn't save — storage error. Your change is kept for this session only.",
-          true,
-        );
-      }
+      // try {
+      //   await window.storage.set(STORAGE_KEY, JSON.stringify(DB), true);
+      // } catch (e) {
+      //   toast(
+      //     "Couldn't save — storage error. Your change is kept for this session only.",
+      //     true,
+      //   );
+      // }
     }
     function shipmentList() {
       return Object.keys(DB)
@@ -3023,11 +3023,11 @@
       }
     }
     async function saveUsers() {
-      try {
-        await window.storage.set(USERS_KEY, JSON.stringify(USERS), true);
-      } catch (e) {
-        toast("Couldn't save user accounts — storage error.", true);
-      }
+      // try {
+      //   await window.storage.set(USERS_KEY, JSON.stringify(USERS), true);
+      // } catch (e) {
+      //   toast("Couldn't save user accounts — storage error.", true);
+      // }
     }
     function seedUsers() {
       USERS = {
